@@ -34,8 +34,10 @@ footer h4{font-size:1.3rem;margin-bottom:8px;color:#F4D096}
 </style>
 <script>
 function pedir(prod){
+  var base = "https://whatsapp.com";
+  var tel = "584122940997";
   var msg = encodeURIComponent("Hola El Baúl del Crochet! Me interesa: " + prod);
-  window.open("https://whatsapp.com" + msg, "_blank");
+  window.location.href = base + tel + "&text=" + msg;
 }
 </script>
 </head>
