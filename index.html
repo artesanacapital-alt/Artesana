@@ -13,7 +13,7 @@ header{background:linear-gradient(180deg,#F2E8DA 0%,var(--bg) 100%);text-align:c
 h1{color:var(--verde);font-size:2rem;margin-bottom:5px}
 .sub{color:var(--terra);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
 .desc{max-width:600px;margin:0 auto 20px;color:var(--suave)}
-.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;padding:12px 26px;border-radius:30px;font-weight:700}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;padding:12px 26px;border-radius:30px;font-weight:700;cursor:pointer;border:none;font-size:1rem}
 .container{max-width:1100px;margin:0 auto;padding:35px 20px}
 .titulo-sec{text-align:center;color:var(--verde);font-size:1.7rem;margin-bottom:8px}
 .bajada{text-align:center;color:var(--suave);margin-bottom:30px}
@@ -23,15 +23,21 @@ h1{color:var(--verde);font-size:2rem;margin-bottom:5px}
 .info{padding:18px;flex-grow:1;display:flex;flex-direction:column;justify-content:space-between}
 .info h3{font-size:1.15rem;margin-bottom:6px}
 .info p{color:var(--suave);font-size:.9rem;margin-bottom:15px}
-.btn-pedir{display:block;text-align:center;background:var(--verde);color:#fff;text-decoration:none;padding:10px;border-radius:8px;font-weight:600}
+.btn-pedir{display:block;width:100%;text-align:center;background:var(--verde);color:#fff;text-decoration:none;padding:10px;border-radius:8px;font-weight:600;cursor:pointer;border:none;font-size:.95rem}
 .encargos{background:#F2E8DA;border-radius:15px;padding:30px 20px;margin-top:40px;text-align:center;border:2px dashed var(--dorado)}
 .encargos h3{color:var(--terra);font-size:1.4rem;margin-bottom:10px}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0}
 .tag{background:#fff;color:var(--verde);padding:7px 14px;border-radius:20px;font-size:.88rem;font-weight:600}
 footer{background:var(--verde);color:#FAF6F0;text-align:center;padding:35px 20px 80px;margin-top:45px}
 footer h4{font-size:1.3rem;margin-bottom:8px;color:#F4D096}
-.float{position:fixed;bottom:18px;right:18px;background:var(--wa);color:#fff;padding:12px 18px;border-radius:50px;text-decoration:none;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.float{position:fixed;bottom:18px;right:18px;background:var(--wa);color:#fff;padding:12px 18px;border-radius:50px;text-decoration:none;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer;border:none;font-size:1rem}
 </style>
+<script>
+function pedir(prod){
+  var msg = encodeURIComponent("Hola El Baúl del Crochet! Me interesa: " + prod);
+  window.open("https://whatsapp.com" + msg, "_blank");
+}
+</script>
 </head>
 <body>
 <header>
@@ -39,20 +45,22 @@ footer h4{font-size:1.3rem;margin-bottom:8px;color:#F4D096}
 <h1>EL BAÚL DEL CROCHET</h1>
 <p class="sub">Creaciones Artesanales y Materiales</p>
 <p class="desc">Tejidos hechos 100% a mano con dedicación y los mejores hilos. Diseños únicos disponibles y pedidos personalizados.</p>
-<a href="https://whatsapp.com" target="_blank" class="btn">Escribir al WhatsApp</a>
+<button onclick="pedir('Información general del catálogo')" class="btn">Escribir al WhatsApp</button>
 </header>
 <div class="container">
 <h2 class="titulo-sec">Nuestro Catálogo</h2>
 <p class="bajada">Toca el botón debajo de cada tejido para consultar disponibilidad y precios por WhatsApp.</p>
 <div class="grid">
-<div class="card"><img src="Forro-morado.jpg" alt="Bolso Morado"><div class="info"><div><h3>Bolso Porta Celular (Morado)</h3><p>Bolso bandolera tejido a mano con detalle de flor. Ideal para llevar tu teléfono seguro.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Forro-negro.jpg" alt="Bolso Negro"><div class="info"><div><h3>Bolso Porta Celular (Negro)</h3><p>Diseño clásico y resistente en color negro con tira larga tejida. Combina con todo.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Forro-volante.jpg" alt="Forro Volante"><div class="info"><div><h3>Forro Tejido para Volante</h3><p>Dale un toque único y cómodo al interior de tu carro. Tejido firme y hecho a medida.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Posavasos.jpg" alt="Posavasos"><div class="info"><div><h3>Set de Posavasos Artesanales</h3><p>Juego de 4 posavasos tejidos con bordes decorativos en tono vinotinto.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Dona-rosa.jpg" alt="Dona Rosa"><div class="info"><div><h3>Dona / Coletero Rosa y Blanco</h3><p>Accesorio tejido para el cabello con diseño de ondas bicolor. Suave y delicado.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Dona-amarrilla.jpg" alt="Dona Amarilla"><div class="info"><div><h3>Dona / Coletero Amarillo</h3><p>Coletero tejido en tono amarillo vibrante con acabado ondeado.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Dona-azul.jpg" alt="Dona Azul"><div class="info"><div><h3>Dona / Coletero Azul y Blanco</h3><p>Combinación delicada en azul cielo y blanco con tejido voluminoso.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
-<div class="card"><img src="Redecilla-negra.jpg" alt="Redecilla Negra"><div class="info"><div><h3>Moñera / Redecilla Negra</h3><p>Cubre moño tejido elegante y clásico, ideal para uso diario, danza o uniformes.</p></div><a href="https://whatsapp.com" target="_blank" class="btn-pedir">Pedir por WhatsApp</a></div></div>
+<div class="card"><img src="Gorro-navideño.jpg" alt="Gorro Navideño"><div class="info"><div><h3>Gorro Navideño Tejido</h3><p>Gorro artesanal perfecto para las fiestas decembrinas. Cómodo, abrigado y hecho a mano.</p></div><button onclick="pedir('Gorro Navideño Tejido')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Gorro-verde.jpg" alt="Gorro Verde"><div class="info"><div><h3>Gorro Tejido Verde</h3><p>Gorro suave y resistente en tono verde, ideal para uso diario o regalo.</p></div><button onclick="pedir('Gorro Tejido Verde')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Forro-morado.jpg" alt="Bolso Morado"><div class="info"><div><h3>Bolso Porta Celular (Morado)</h3><p>Bolso bandolera tejido a mano con detalle de flor. Ideal para llevar tu teléfono seguro.</p></div><button onclick="pedir('Bolso Porta Celular Morado')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Forro-negro.jpg" alt="Bolso Negro"><div class="info"><div><h3>Bolso Porta Celular (Negro)</h3><p>Diseño clásico y resistente en color negro con tira larga tejida. Combina con todo.</p></div><button onclick="pedir('Bolso Porta Celular Negro')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Forro-volante.jpg" alt="Forro Volante"><div class="info"><div><h3>Forro Tejido para Volante</h3><p>Dale un toque único y cómodo al interior de tu carro. Tejido firme y hecho a medida.</p></div><button onclick="pedir('Forro Tejido para Volante')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Posavasos.jpg" alt="Posavasos"><div class="info"><div><h3>Set de Posavasos Artesanales</h3><p>Juego de 4 posavasos tejidos con bordes decorativos en tono vinotinto.</p></div><button onclick="pedir('Set de Posavasos Artesanales')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Dona-rosa.jpg" alt="Dona Rosa"><div class="info"><div><h3>Dona / Coletero Rosa y Blanco</h3><p>Accesorio tejido para el cabello con diseño de ondas bicolor. Suave y delicado.</p></div><button onclick="pedir('Dona / Coletero Rosa y Blanco')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Dona-amarrilla.jpg" alt="Dona Amarilla"><div class="info"><div><h3>Dona / Coletero Amarillo</h3><p>Coletero tejido en tono amarillo vibrante con acabado ondeado.</p></div><button onclick="pedir('Dona / Coletero Amarillo')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Dona-azul.jpg" alt="Dona Azul"><div class="info"><div><h3>Dona / Coletero Azul y Blanco</h3><p>Combinación delicada en azul cielo y blanco con tejido voluminoso.</p></div><button onclick="pedir('Dona / Coletero Azul y Blanco')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
+<div class="card"><img src="Redecilla-negra.jpg" alt="Redecilla Negra"><div class="info"><div><h3>Moñera / Redecilla Negra</h3><p>Cubre moño tejido elegante y clásico, ideal para uso diario, danza o uniformes.</p></div><button onclick="pedir('Moñera / Redecilla Negra')" class="btn-pedir">Pedir por WhatsApp</button></div></div>
 </div>
 <div class="encargos">
 <h3>¿Buscas algo especial? ¡Lo tejemos por encargo!</h3>
@@ -64,7 +72,7 @@ footer h4{font-size:1.3rem;margin-bottom:8px;color:#F4D096}
 <span class="tag">📱 Forros para Celulares</span>
 <span class="tag">🧵 Hilos y Materiales</span>
 </div>
-<a href="https://whatsapp.com" target="_blank" class="btn-pedir" style="display:inline-block;padding:12px 24px">Cotizar pedido personalizado</a>
+<button onclick="pedir('Un pedido personalizado tejido')" class="btn-pedir" style="display:inline-block;width:auto;padding:12px 24px">Cotizar pedido personalizado</button>
 </div>
 </div>
 <footer>
@@ -73,6 +81,6 @@ footer h4{font-size:1.3rem;margin-bottom:8px;color:#F4D096}
 <p>📱 WhatsApp: +58 0412-2940997</p>
 <p style="margin-top:15px;font-size:.8rem;opacity:.8">Hecho a mano con amor • Caracas, Venezuela</p>
 </footer>
-<a href="https://whatsapp.com" target="_blank" class="float">💬 WhatsApp</a>
+<button onclick="pedir('Consulta desde la página web')" class="float">💬 WhatsApp</button>
 </body>
 </html>
